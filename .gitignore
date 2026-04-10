@@ -1,0 +1,16 @@
+# Node.js
+node_modules/
+*.log
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# IDE configurations
+.idea/
+.vscode/
+.DS_Store
+*.swp
